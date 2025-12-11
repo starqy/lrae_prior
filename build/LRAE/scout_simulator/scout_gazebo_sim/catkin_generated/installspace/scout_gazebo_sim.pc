@@ -1,0 +1,8 @@
+prefix=/media/isee324/2a90eb70-2d62-4af4-b04a-0fcdde4122a5/qy/learn/LRAE_prior_ws/install
+
+Name: scout_gazebo_sim
+Description: Description of scout_gazebo_sim
+Version: 0.0.1
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib 
+Requires: roscpp sensor_msgs

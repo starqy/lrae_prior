@@ -1,0 +1,13 @@
+digraph G {
+"base_link" -> "chassis_link"[label="Broadcaster: /robot_state_publisher\nAverage rate: 10000.000 Hz\nMost recent transform: 0.000 ( 1760857225.829 sec old)\nBuffer length: 0.000 sec\n"];
+"odom" -> "base_link"[label="Broadcaster: /lio_sam_imuPreintegration\nAverage rate: 100.202 Hz\nMost recent transform: 1760857225.828 ( 0.002 sec old)\nBuffer length: 4.980 sec\n"];
+"chassis_link" -> "imu_link"[label="Broadcaster: /robot_state_publisher\nAverage rate: 10000.000 Hz\nMost recent transform: 0.000 ( 1760857225.829 sec old)\nBuffer length: 0.000 sec\n"];
+"chassis_link" -> "navsat_link"[label="Broadcaster: /robot_state_publisher\nAverage rate: 10000.000 Hz\nMost recent transform: 0.000 ( 1760857225.829 sec old)\nBuffer length: 0.000 sec\n"];
+"chassis_link" -> "velodyne"[label="Broadcaster: /robot_state_publisher\nAverage rate: 10000.000 Hz\nMost recent transform: 0.000 ( 1760857225.829 sec old)\nBuffer length: 0.000 sec\n"];
+"map" -> "odom"[label="Broadcaster: /lio_sam_imuPreintegration\nAverage rate: 100.202 Hz\nMost recent transform: 1760857225.828 ( 0.002 sec old)\nBuffer length: 4.980 sec\n"];
+"odom" -> "lidar_link"[label="Broadcaster: /lio_sam_mapOptmization\nAverage rate: 5.173 Hz\nMost recent transform: 1760857225.381 ( 0.448 sec old)\nBuffer length: 4.640 sec\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1760857225.829"[ shape=plaintext ] ;
+ }->"map";
+}

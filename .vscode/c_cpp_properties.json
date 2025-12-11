@@ -1,0 +1,30 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/media/isee324/2a90eb70-2d62-4af4-b04a-0fcdde4122a5/qy/learn/LRAE_ws/devel/include/**",
+        "/home/isee324/scout_ws/devel/include/**",
+        "/home/isee324/ws_livox/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/media/isee324/2a90eb70-2d62-4af4-b04a-0fcdde4122a5/qy/learn/LRAE_ws/src/LRAE/fitplane/include/**",
+        "/media/isee324/2a90eb70-2d62-4af4-b04a-0fcdde4122a5/qy/learn/LRAE_ws/src/LRAE/gen_local_goal/include/**",
+        "/media/isee324/2a90eb70-2d62-4af4-b04a-0fcdde4122a5/qy/learn/LRAE_ws/src/LRAE/lrae_planner/include/**",
+        "/home/isee324/scout_ws/src/scout_ros/scout_base/include/**",
+        "/media/isee324/2a90eb70-2d62-4af4-b04a-0fcdde4122a5/qy/learn/LRAE_ws/src/LRAE/scout_simulator/scout_gazebo_sim/include/**",
+        "/media/isee324/2a90eb70-2d62-4af4-b04a-0fcdde4122a5/qy/learn/LRAE_ws/src/LRAE/sensor_conversion/include/**",
+        "/home/isee324/scout_ws/src/ugv_sdk/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-arm64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

@@ -1,0 +1,8 @@
+prefix=/media/isee324/2a90eb70-2d62-4af4-b04a-0fcdde4122a5/qy/learn/LRAE_prior_ws/devel
+
+Name: local_planner
+Description: Description of local_planner
+Version: 0.0.1
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: roscpp std_msgs sensor_msgs pcl_ros
